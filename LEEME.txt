@@ -1,0 +1,16 @@
+WORKOUT 2027 - VERSION 2.3
+
+Contenido: index.html, manifest.webmanifest, sw.js e iconos. Hay que subirlos juntos, en la misma carpeta.
+
+1) Subir la carpeta a un sitio web (HTTPS):
+   - Netlify Drop (app.netlify.com/drop): arrastra la carpeta y te da una direccion.
+   - o GitHub Pages: sube los archivos a un repositorio y activa Pages.
+2) Abrir esa direccion en el movil:
+   - Android (Chrome): menu de los tres puntos > "Instalar aplicacion".
+   - iPhone (Safari): boton Compartir > "Anadir a pantalla de inicio".
+3) Despues de la primera carga funciona sin conexion.
+
+Los datos se guardan en el movil. Haz copias de seguridad desde Ajustes > "Copia de seguridad".
+Para pasar los datos de la version web a esta app: en la version web, Ajustes > Copia de seguridad > Copiar; en la app, Ajustes > pegar y "Importar y sustituir".
+
+Si ya tenias la version 1 instalada: sube esta carpeta al mismo sitio y se actualiza sola al abrirla con conexion (cierra y abre la app dos veces). Tus datos se mantienen.
