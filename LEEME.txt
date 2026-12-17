@@ -1,4 +1,4 @@
-WORKOUT 2027 - VERSION 2.3
+WORKOUT 2027 - VERSION 2.5
 
 Contenido: index.html, manifest.webmanifest, sw.js e iconos. Hay que subirlos juntos, en la misma carpeta.
 
